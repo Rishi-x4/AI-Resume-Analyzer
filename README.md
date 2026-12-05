@@ -133,3 +133,4 @@ Built using Python, Streamlit, Natural Language Processing, and Machine Learning
 ---
 
 **If you find this project useful, consider giving it a star! ⭐**
+Live - https://ai-resume-analyzer-o5sidfl8y8a7uq6yxcsyky.streamlit.app/
