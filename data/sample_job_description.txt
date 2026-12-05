@@ -1,0 +1,35 @@
+
+JOB TITLE: Junior Machine Learning Engineer
+
+JOB SUMMARY:
+We are looking for a motivated Junior Machine Learning Engineer
+to develop intelligent applications using AI and Machine Learning.
+
+REQUIRED SKILLS:
+- Python
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- SQL
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- Generative AI
+- Git and GitHub
+
+RESPONSIBILITIES:
+- Develop and test machine learning models.
+- Work with structured and unstructured datasets.
+- Build AI-powered applications.
+- Perform data preprocessing and analysis.
+- Collaborate with development teams.
+- Research new AI and ML technologies.
+
+QUALIFICATIONS:
+- Knowledge of Python programming.
+- Understanding of machine learning concepts.
+- Familiarity with NLP techniques.
+- Problem-solving and analytical skills.
+- Knowledge of Git and GitHub.
